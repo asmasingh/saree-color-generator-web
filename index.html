@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saree Color Combination Generator</title>
+  https://fonts.gstatic.com
+  https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap
+  <link rel="stylesheet" href="stylesn" content="Industry-based color palette generator for sarees. Themes include Festive, Heritage, Modern Minimal, EU Export, Bridal, Pastels, Indigo/Natural Dye and more." />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <div class="logo">🧵</div>
+      <div>
+        <h1>Saree Color Combination Generator</h1>
+        <p class="tagline">Industry-based palettes for Indian ethnic textiles</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="btn-export" class="btn primary" title="Export palette as PNG">Export PNG</button>
+      <button id="btn-copy-all" class="btn" title="Copy all HEX">Copy HEX</button>
+      <button id="btn-download-json" class="btn" title="Download palette JSON">Download JSON</button>
+      <a id="btn-github"   </div>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <div class="control">
+        <label for="theme">Theme</label>
+        <select id="theme"></select>
+      </div>
+      <div class="control">
+        <label for="season">Season</label>
+        <select id="season">
+          <option value="any" selected>Any</option>
+          <option value="summer">Summer</option>
+          <option value="festive">Festive</option>
+          <option value="wedding">Wedding</option>
+          <option value="export">Export/EU</option>
+        </select>
+      </div>
+      <div class="control">
+        <label for="count"># Colors</label>
+        <input type="range" id="count" min="3" max="6" step="1" value="4"/>
+        <span id="count-val">4</span>
+      </div>
+      <div class="control">
+        <label>Finish</label>
+        <div class="segmented">
+          <input type="radio" name="finish" id="finish-matte" value="matte" checked>
+          <label for="finish-matte">Matte</label>
+          <input type="radio" name="finish" id="finish-sheen" value="sheen">
+          <label for="finish-sheen">Sheen</label>
+          <input type="radio" name="finish" id="finish-metallic" value="metallic">
+          <label for="finish-metallic">Metallic</label>
+        </div>
+      </div>
+      <div class="control actions">
+        <button id="btn-generate" class="btn primary">Generate</button>
+        <button id="btn-random" class="btn">Randomize</button>
+        <button id="btn-tone-up" class="btn ghost" title="Slightly lighter">Lighter</button>
+        <button id="btn-tone-down" class="btn ghost" title="Slightly darker">Darker</button>
+      </div>
+    </section>
+
+    <section id="palette-out" class="palette"></section>
+
+    <section id="usage-out" class="usage"></section>
+
+    <section class="tips">
+      <details>
+        <summary>Why these palettes work (industry logic)</summary>
+        <ul>
+          <li><strong>Festive & Heritage:</strong> High-saturation contrast with warm metallic accents sells better for Diwali/Navratri; black/indigo bases with rust/madder echo Ajrakh & Kalamkari.</li>
+          <li><strong>Modern Minimal:</strong> Urban office wear prefers cool/neutral schemes with one calm accent (teal/dusty rose).</li>
+          <li><strong>EU Export:</strong> Muted, earthy, low-saturation palettes (sage, stone, clay) align with EU taste and sustainability stories.</li>
+          <li><strong>Summer Pastels:</strong> LTV is higher for pastel cottons Apr–Jul; breathable look and lighter value range.</li>
+          <li><strong>Luxury/Bridal:</strong> Deep jewel tones with antique gold/pearl highlights convey richness.</li>
+        </ul>
+      </details>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <span>© 2026 Saree Palette Tool · Built for textile teams</span>
+  </footer>
+
+  <canvas id="export-canvas" class="hidden" width="1600" height="900"></canvas>
+  app.js</script>
+</body>
+</html>
+``
